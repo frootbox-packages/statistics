@@ -190,10 +190,6 @@ final class StatisticsTest extends NotesTestCase
         self::assertSame(['Statistics', 'Statistik'], [$help->title('en'), $help->title('de')]);
     }
 
-    protected function tables(): array
-    {
-        return [Tally::PAGES, Tally::SOURCES, Tally::DEVICES];
-    }
 
     protected function environment(): Environment
     {

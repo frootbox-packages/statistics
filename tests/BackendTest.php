@@ -57,10 +57,6 @@ final class BackendTest extends BackendTestCase
         self::assertSame(403, $this->request('GET', '/cms/statistics', session: $session)->getStatusCode());
     }
 
-    protected function tables(): array
-    {
-        return [Tally::PAGES, Tally::SOURCES, Tally::DEVICES];
-    }
 
     protected function extensions(): Extensions
     {
